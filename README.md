@@ -1,31 +1,9 @@
-##Supply and Demand Balance Calculator
+# Supply and Demand Balance Calculator
 
-##Description
-This project is a simple Python program that demonstrates the concept pf supply and demand balance.
+A Python program that lets you select two products and compares their combined value with the target supply-demand balance of 200.
 
-The user selects two values from a list using their index numbers. The selected values are added together and compared with a predefined equilibrium value.
+## Run
 
-##Features
-- Select values using list indexes
-- Add two selected values
-- Compare the total with an equilibrium value
-- Display whether the total is above, below or equal to the equilibrium point
-- Use conditional statements to make decisions
+python Supply_demand_balance.py
 
-##Python Concepts Used
-- Lists
-- Indexing
-- input()
-- int()
-- Addition(+)
-- 'if','elif','else'
-- print()
-
-##Project Purpose
-This project combines a basic economics concept with fundamental Python programming skills.
-
-##Future Improvements
-- Add product names
-- Allow custom values
-- Add graphical visualizations
-
+Enter valid product indexes from 0 to 4 when prompted.
